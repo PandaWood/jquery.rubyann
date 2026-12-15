@@ -1,7 +1,7 @@
-// Type definitions for jquery.rubyann 1.0.6
-// Project: https://github.com/PandaWood/rubyann
+// Type definitions for jquery.rubyann 2.0.0
+// Project: https://github.com/PandaWood/jquery.rubyann
 // Definitions by: Peter van der Woude <https://github.com/PandaWood>
-// Definitions: https://github.com/PandaWood/rubyann
+// Definitions: https://github.com/PandaWood/jquery.rubyann
 // TypeScript Version: 2.8
 
 /// <reference types="jquery"/>

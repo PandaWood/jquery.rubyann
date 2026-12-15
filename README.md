@@ -6,6 +6,17 @@ _(see also non-jquery [rubyann](https://github.com/PandaWood/rubyann))_
 
 [Ruby Characters](http://en.wikipedia.org/wiki/Ruby_character) (annotations) are small reading aids that are placed on top of characters (eg [furigana](http://en.wikipedia.org/wiki/Furigana) with kanji in Japanese).
 
+#### Install
+
+    npm install jquery.rubyann
+
+or with a `<script>` tag, after jQuery:
+
+    <script src="https://unpkg.com/jquery.rubyann"></script>
+
+__jquery.rubyann__ works with jQuery 1.12 and later (including jQuery 4), which you need to include yourself.
+The plugin adds itself to the global `$`, so jQuery has to be loaded first.
+
 #### Example
 
 Below, is the required HTML to render a simple sentence using ruby annotations.
@@ -68,9 +79,11 @@ Feel free to create an issue or drop me an email.
 [NodeJS](http://www.nodejs.org)
 
 #### Run
-`npm install` or `yarn` - installs the (NPM) dependencies ([yarn](https://yarnpkg.com/) is highly recommended)
+`npm install` - installs the (NPM) dependencies
 
 `npm run release` transpiles all source and minifies the main plugin source to 'dist' directory
 
 `npm run test` transpiles and runs the test suite
+
+`npm run lint` checks the package that would be published, with [publint](https://publint.dev)
 

@@ -1,14 +1,22 @@
 {
   "name": "jquery.rubyann",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "description": "rubyann is a jQuery plugin which uses a simple custom-syntax to create ruby annotations (eg furigana) in HTML",
+  "type": "commonjs",
   "main": "dist/jquery.rubyann.js",
   "types": "ts/jquery.rubyann.d.ts",
+  "files": [
+    "dist",
+    "css",
+    "ts/jquery.rubyann.d.ts"
+  ],
   "scripts": {
     "build": "coffee --compile --print src/jquery.rubyann.coffee | terser --compress --mangle --output dist/jquery.rubyann.js",
     "release": "npm run build",
     "pretest": "coffee --compile --output js tests/rubyann_tests.coffee",
-    "test": "node tests/run.js"
+    "test": "node tests/run.js",
+    "lint": "publint",
+    "prepublishOnly": "npm run build && npm test && npm run lint"
   },
   "repository": {
     "type": "git",
@@ -29,13 +37,21 @@
     "url": "https://github.com/PandaWood/jquery.rubyann/issues"
   },
   "homepage": "https://github.com/PandaWood/jquery.rubyann#readme",
-  "dependencies": {
-    "jquery": "<=3.5.1"
+  "peerDependencies": {
+    "@types/jquery": "*",
+    "jquery": ">=1.12"
+  },
+  "peerDependenciesMeta": {
+    "@types/jquery": {
+      "optional": true
+    }
   },
   "devDependencies": {
-    "@types/jquery": "^2.0.49",
+    "@types/jquery": "^4.0.1",
     "coffeescript": "^2.7.0",
+    "jquery": "^4.1.0",
     "jsdom": "^29.1.1",
+    "publint": "^0.3.25",
     "qunit": "^2.20.0",
     "terser": "^5.31.0"
   }
